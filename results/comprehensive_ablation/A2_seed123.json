@@ -1,0 +1,22 @@
+{
+  "config_id": "A2",
+  "config_name": "GRU",
+  "group": "A",
+  "seed": 123,
+  "timestamp": "2026-03-29T20:13:49.332864",
+  "metrics": {
+    "kde_r2_scaled": 0.7739813376274565,
+    "kde_mse_scaled": 0.00015638198237866163,
+    "kde_r2": 0.773981100980755,
+    "kde_mae": 7.656632575406466e-07,
+    "he_global_recall": 1.0,
+    "he_global_precision": 0.7777777777777778,
+    "he_regional_recall": 0.8823529411764706,
+    "he_regional_fa_rate": 0.4444444444444444,
+    "he_regional_precision": 0.5555555555555556,
+    "he_regional_f1": 0.6818181818181819,
+    "he_regional_tp": 15,
+    "he_regional_fn": 2,
+    "he_regional_fp": 12
+  }
+}

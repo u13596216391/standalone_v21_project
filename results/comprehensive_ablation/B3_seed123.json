@@ -1,0 +1,22 @@
+{
+  "config_id": "B3",
+  "config_name": "v21 no HE branch",
+  "group": "B",
+  "seed": 123,
+  "timestamp": "2026-03-26T00:01:03.576237",
+  "metrics": {
+    "kde_r2_scaled": -0.10838492745250794,
+    "kde_mse_scaled": 0.000766890065278858,
+    "kde_r2": -0.00721256589743402,
+    "kde_mae": 1.4395009899905625e-06,
+    "he_global_recall": 1.0,
+    "he_global_precision": 0.7777777777777778,
+    "he_regional_recall": 1.0,
+    "he_regional_fa_rate": 0.8988095238095238,
+    "he_regional_precision": 0.10119047619047619,
+    "he_regional_f1": 0.18378378378378377,
+    "he_regional_tp": 17,
+    "he_regional_fn": 0,
+    "he_regional_fp": 151
+  }
+}

@@ -1,0 +1,112 @@
+batch_size: 256
+cutoff_datetime: '2025-06-19 23:59:59'
+d_model: 64
+data_paths:
+  bottom_file: g:/result_test/MEP/插值数据/bottom_surface.csv
+  ms_folder: g:/result_test/MEP/01 excel/csv
+  progress_file: g:/result_test/SP/processed/merged_20250629161139_综采数据_日期进尺关系.csv
+  progress_time_column: 日期
+  support_file: g:/result_test/SP/processed/merged_20250629161139_综采数据.csv
+  top_file: g:/result_test/MEP/插值数据/top_surface.csv
+device: cuda
+dropout: 0.0078
+enhanced_features_config:
+  kde_percentiles:
+  - 75
+  - 90
+  period: 4
+  support_windows:
+  - 3
+  - 7
+  use_kde_metrics: false
+  use_ms_count: false
+  use_periodic: false
+  use_rolling_support: true
+epochs: 80
+kdeg:
+  interval_days: 7
+  output_dir: kdeg_results
+  x_grid_size: 60
+  y_grid_size: 30
+  z_grid_size: 15
+learning_rate: 5.0e-05
+loss_weights:
+  attention_weight: 0.1
+  mae_weight: 0.5
+  mse_weight: 1.0
+  smooth_l1_weight: 0.3
+mamba_params:
+  d_conv: 4
+  d_state: 16
+  dt_rank: auto
+  expand: 2
+model_type: EnhancedDualPathTransformerPredictor_v7_Enhanced
+nhead: 2
+num_layers: 4
+patience: 10
+robustness:
+  enabled: true
+  seeds:
+  - 42
+  - 123
+  - 456
+seed: 42
+spatial_params:
+  base_y: 4394730
+  face_length: 265.6
+  grid_size_x: 200
+  grid_size_y: 100
+  ms_x_abs_ref: 517119
+  ms_x_org_ref: 1750
+  ms_y_abs_ref: 4394730
+  ms_y_org_ref: 0
+  start_x: 517119
+stage1:
+  batch_size: 325
+  epochs: 150
+  learning_rate: 0.00017175482489007385
+  models:
+  - dual_path
+  - EnhancedDualPathTransformerPredictor_v7
+  - EnhancedDualPathTransformerPredictor_v14
+  output_dir: pretrain_runs
+  patience: 60
+  test_ratio: 0.1
+  use_time_aware: false
+  val_ratio: 0.1
+  weight_decay: 3.816e-05
+stage2:
+  batch_size: 256
+  epochs: 80
+  history_days: 15
+  learning_rate: 5.0e-05
+  output_dir: finetune_runs
+  patience: 10
+  pred_days: 3
+  pretrain_dir: pretrain_runs
+  test_ratio: 0.1
+  time_step_days: 1
+  use_time_aware: true
+  val_ratio: 0.1
+  weight_decay: 3.816e-05
+start_datetime: '2025-03-26 00:00:00'
+stgnn_params:
+  dropout: 0.2
+  gcn_depth: 2
+test_ratio: 0.1
+time_steps: 15
+timeline:
+  stage1_end: '2025-03-25'
+  stage1_start: '2024-09-26'
+  stage2_end: '2025-06-19'
+  stage2_start: '2025-03-26'
+use_enhanced_features: true
+use_time_aware: true
+val_ratio: 0.1
+weight_decay: 3.816e-05
+xgboost_params:
+  colsample_bytree: 0.8
+  learning_rate: 0.05
+  max_depth: 5
+  n_estimators: 500
+  subsample: 0.8

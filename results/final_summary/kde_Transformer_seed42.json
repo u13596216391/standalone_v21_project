@@ -1,0 +1,12 @@
+{
+  "config": "Transformer",
+  "seed": 42,
+  "metrics": {
+    "kde_r2_scaled": 0.9714775983303017,
+    "kde_mse_scaled": 1.9734610759769566e-05,
+    "kde_r2_real": 0.9716319466147962,
+    "kde_rmse_real": 8.748654869663204e-07,
+    "kde_mae_real": 2.8766439046188284e-07
+  },
+  "timestamp": "2026-03-26T19:46:51.833202"
+}

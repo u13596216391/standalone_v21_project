@@ -1,0 +1,22 @@
+{
+  "config_id": "B5",
+  "config_name": "v21 no dist-to-face",
+  "group": "B",
+  "seed": 42,
+  "timestamp": "2026-03-26T01:33:44.565230",
+  "metrics": {
+    "kde_r2_scaled": 0.06832797567934545,
+    "kde_mse_scaled": 0.0006446224870160222,
+    "kde_r2": 0.0857081274256748,
+    "kde_mae": 1.3728749217736043e-06,
+    "he_global_recall": 1.0,
+    "he_global_precision": 0.7777777777777778,
+    "he_regional_recall": 0.8823529411764706,
+    "he_regional_fa_rate": 0.7115384615384616,
+    "he_regional_precision": 0.28846153846153844,
+    "he_regional_f1": 0.4347826086956522,
+    "he_regional_tp": 15,
+    "he_regional_fn": 2,
+    "he_regional_fp": 37
+  }
+}

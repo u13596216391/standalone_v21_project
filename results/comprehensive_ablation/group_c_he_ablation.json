@@ -1,0 +1,357 @@
+{
+  "experiment_group": "C",
+  "description": "HE Regional Prediction Ablation: gating strategies, CNN vs fallback, lightweight features, threshold optimization",
+  "timestamp": "2026-03-24T22:10:50.014337",
+  "model_path": "results_v21/best_model_v21.pth",
+  "test_windows": 9,
+  "he_global_metrics": {
+    "he_global_recall": 1.0,
+    "he_global_precision": 1.0,
+    "he_global_auc": 1.0
+  },
+  "configurations": [
+    {
+      "name": "C1: Fallback + No Gate",
+      "threshold": 0.5,
+      "tp": 12,
+      "fn": 5,
+      "fp": 62,
+      "tn": 191,
+      "recall": 0.7058823529411765,
+      "false_alarm_rate": 0.8378378378378378,
+      "precision": 0.16216216216216217,
+      "f1": 0.26373626373626374,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 12,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 12,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 12,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 6,
+          "fn": 3,
+          "fp": 13,
+          "recall": 0.6666666666666666,
+          "precision": 0.3157894736842105
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 13,
+          "recall": 1.0,
+          "precision": 0.3157894736842105
+        }
+      }
+    },
+    {
+      "name": "C2: Fallback + Soft Gate",
+      "threshold": 0.5,
+      "tp": 12,
+      "fn": 5,
+      "fp": 2,
+      "tn": 251,
+      "recall": 0.7058823529411765,
+      "false_alarm_rate": 0.14285714285714285,
+      "precision": 0.8571428571428571,
+      "f1": 0.7741935483870968,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 6,
+          "fn": 3,
+          "fp": 1,
+          "recall": 0.6666666666666666,
+          "precision": 0.8571428571428571
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "name": "C3: Fallback + Hard Gate",
+      "threshold": 0.5,
+      "tp": 12,
+      "fn": 5,
+      "fp": 2,
+      "tn": 251,
+      "recall": 0.7058823529411765,
+      "false_alarm_rate": 0.14285714285714285,
+      "precision": 0.8571428571428571,
+      "f1": 0.7741935483870968,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 6,
+          "fn": 3,
+          "fp": 1,
+          "recall": 0.6666666666666666,
+          "precision": 0.8571428571428571
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "name": "C4: CNN + No Gate",
+      "threshold": 0.5,
+      "tp": 15,
+      "fn": 2,
+      "fp": 80,
+      "tn": 173,
+      "recall": 0.8823529411764706,
+      "false_alarm_rate": 0.8421052631578947,
+      "precision": 0.15789473684210525,
+      "f1": 0.26785714285714285,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 19,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 12,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 12,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 9,
+          "fn": 0,
+          "fp": 17,
+          "recall": 1.0,
+          "precision": 0.34615384615384615
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 20,
+          "recall": 1.0,
+          "precision": 0.23076923076923078
+        }
+      }
+    },
+    {
+      "name": "C5: CNN + Hard Gate",
+      "threshold": 0.5,
+      "tp": 15,
+      "fn": 2,
+      "fp": 20,
+      "tn": 233,
+      "recall": 0.8823529411764706,
+      "false_alarm_rate": 0.5714285714285714,
+      "precision": 0.42857142857142855,
+      "f1": 0.5769230769230769,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 9,
+          "fn": 0,
+          "fp": 5,
+          "recall": 1.0,
+          "precision": 0.6428571428571429
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 8,
+          "recall": 1.0,
+          "precision": 0.42857142857142855
+        }
+      }
+    },
+    {
+      "name": "C6: CNN + Hard Gate + Lightweight",
+      "threshold": 0.5,
+      "tp": 12,
+      "fn": 5,
+      "fp": 2,
+      "tn": 251,
+      "recall": 0.7058823529411765,
+      "false_alarm_rate": 0.14285714285714285,
+      "precision": 0.8571428571428571,
+      "f1": 0.7741935483870968,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 6,
+          "fn": 3,
+          "fp": 1,
+          "recall": 0.6666666666666666,
+          "precision": 0.8571428571428571
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "name": "C7: CNN + Hard Gate + LW + th=0.34",
+      "threshold": 0.34,
+      "tp": 12,
+      "fn": 5,
+      "fp": 9,
+      "tn": 244,
+      "recall": 0.7058823529411765,
+      "false_alarm_rate": 0.42857142857142855,
+      "precision": 0.5714285714285714,
+      "f1": 0.6315789473684211,
+      "per_xzone": {
+        "xzone_1": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_2": {
+          "tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_3": {
+          "tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "xzone_4": {
+          "tp": 6,
+          "fn": 3,
+          "fp": 1,
+          "recall": 0.6666666666666666,
+          "precision": 0.8571428571428571
+        },
+        "xzone_5": {
+          "tp": 6,
+          "fn": 0,
+          "fp": 8,
+          "recall": 1.0,
+          "precision": 0.42857142857142855
+        }
+      }
+    }
+  ]
+}

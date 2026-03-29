@@ -1,0 +1,34 @@
+{
+  "task1_kde": {
+    "raw_r2_scaled": 0.6588,
+    "l2_r2_scaled": 0.9301,
+    "raw_r2_real": 0.8794,
+    "l2_r2_real": 0.9301,
+    "training_eval_r2": 0.9788
+  },
+  "task2_he": {
+    "he_global_recall": 1.0,
+    "he_global_precision": 1.0,
+    "no_gate": {
+      "recall": 0.706,
+      "fa": 0.838,
+      "f1": 0.264
+    },
+    "hard_gate_th05": {
+      "recall": 0.706,
+      "fa": 0.143,
+      "f1": 0.774
+    },
+    "proposed_th032": {
+      "recall": 0.882,
+      "fa": 0.286,
+      "f1": 0.789
+    }
+  },
+  "task3_support": {
+    "raw_8h_mae": 5.251,
+    "l2_8h_mae": 4.985,
+    "raw_8h_r2": 0.519,
+    "l2_8h_r2": 0.546
+  }
+}

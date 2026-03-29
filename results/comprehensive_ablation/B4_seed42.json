@@ -1,0 +1,22 @@
+{
+  "config_id": "B4",
+  "config_name": "v21 shared encoder",
+  "group": "B",
+  "seed": 42,
+  "timestamp": "2026-03-26T00:38:04.845600",
+  "metrics": {
+    "kde_r2_scaled": -0.014488867103988001,
+    "kde_mse_scaled": 0.0007019234471954405,
+    "kde_r2": 0.2655526789954967,
+    "kde_mae": 1.2633732227135925e-06,
+    "he_global_recall": 1.0,
+    "he_global_precision": 0.7777777777777778,
+    "he_regional_recall": 0.7647058823529411,
+    "he_regional_fa_rate": 0.5,
+    "he_regional_precision": 0.5,
+    "he_regional_f1": 0.6046511627906976,
+    "he_regional_tp": 13,
+    "he_regional_fn": 4,
+    "he_regional_fp": 13
+  }
+}
